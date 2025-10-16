@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/main_header_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/unggu"
+        android:padding="12dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Entertain NEWS"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/putih"
+            android:gravity="center_vertical"
+            />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/bottom_action_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tombol_Aksi_Di_Bawah"
+        android:backgroundTint="@color/unggu"
+        android:textColor="@color/putih"
+        android:padding="12dp"
+        android:textStyle="bold"
+        android:layout_alignParentBottom="true"
+        android:elevation="6dp"
+        tools:ignore="ButtonStyle"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" android:layout_below="@id/main_header_bar"
+        android:layout_above="@id/bottom_action_button">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="0dp"
+                android:background="@color/putih"
+                android:elevation="3dp"
+                android:paddingBottom="8dp"> <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/sapa"
+                android:scaleType="centerCrop"
+                android:contentDescription="gambar_arikel"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="umay"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/hitam"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Umay dilahirkan di Rumah Sakit Haji Jakarta, Makasar, Jakarta Timur. Ia berasal dari keluarga Alawiyyin, yang merupakan orang Arab Hadhrami dengan marga Aal Shihāb-Uddīn. Ayahnya merupakan seorang karyawan swasta bernama Said Hanafi Shahab,[3] sedangkan ibunya merupakan orang Betawi bernama Yahni Dahmayanti.[4] Umay mempunyai satu adik laki-laki bernama Raffi Shahab.[5] "
+                    android:textColor="@color/hitam"
+                    android:layout_marginTop="4dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <Button
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Suka"
+                        android:backgroundTint="@color/unggu"
+                        android:textColor="@color/putih"
+                        android:layout_marginEnd="8dp"
+                        tools:ignore="ButtonStyle"/>
+
+                    <Button
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bagikan"
+                        android:backgroundTint="@color/unggu"
+                        android:textColor="@color/putih"
+                        tools:ignore="ButtonStyle"/>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:background="@color/putih"
+                android:elevation="3dp"
+                android:paddingBottom="8dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:src="@drawable/pacar"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="gambar_artikel"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="jefri"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/hitam"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Jefry Nikhol (lahir 15 Januari 1999), lebih dikenal dengan ejaan Jefri Nichol adalah pemeran dan model Indonesia. Ia mulai dikenal luas berkat perannya sebagai Nathan dalam film Dear Nathan pada tahun 2017. "
+                    android:textColor="@color/hitam"
+                    android:layout_marginTop="4dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <Button
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Suka"
+                        android:backgroundTint="@color/unggu"
+                        android:textColor="@color/putih"
+                        android:layout_marginEnd="8dp"
+                        tools:ignore="ButtonStyle"/>
+
+                    <Button
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bagikan"
+                        android:backgroundTint="@color/unggu"
+                        android:textColor="@color/putih"
+                        tools:ignore="ButtonStyle"/>
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="80dp" android:background="@color/putih"
+                android:elevation="3dp"
+                android:paddingBottom="8dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="180dp"
+                    android:src="@drawable/angga"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="gambar_artikel"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="angga yunanda"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/hitam"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=" Angga Aldi Yunanda (lahir 16 Mei 2000) adalah pemeran dan penyanyi Indonesia. Ia dikenal dikenal luas berkat perannya dalam serial Malu-Malu Kucing dan Mermaid in Love. Tak puas dengan dunia akting, Angga pun mencoba terjun ke dunia tarik suara"
+                    android:textColor="@color/hitam"
+                    android:layout_marginTop="4dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <Button
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Suka"
+                        android:backgroundTint="@color/unggu"
+                        android:textColor="@color/putih"
+                        android:layout_marginEnd="8dp"
+                        tools:ignore="ButtonStyle"/>
+
+                    <Button
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bagikan"
+                        android:backgroundTint="@color/unggu"
+                        android:textColor="@color/putih"
+                        tools:ignore="ButtonStyle"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
